@@ -1,0 +1,8 @@
+[
+    {
+        "attacker_ip": "185.220.101.5",
+        "failed_attempts": 61,
+        "verdict": "CRITICAL_BRUTEFORCE_DETECTED",
+        "detected_at": "2026-07-31 14:34:04.603221"
+    }
+]
