@@ -23,7 +23,7 @@ SOC-Log-Parser/
 ├── detector.py          # Основной скрипт парсинга и анализа
 ├── generate_logs.py     # Генератор тестовых логов
 ├── test_parser.py       # Тесты регулярного выражения
-├── whitelist.txt        # Список доверенных IP (пока не интегрирован)
+├── whitelist.txt        # Список доверенных IP
 ├── .gitignore
 └── README.md
 ```
